@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival Countdown</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="background-animation">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        
+        <header>
+            <h1 class="festival-title">🎪 Summer Music Festival 🎪</h1>
+            <p class="festival-date">August 15, 2025</p>
+        </header>
+        
+        <main class="countdown-container">
+            <div class="countdown-wrapper">
+                <div class="time-unit">
+                    <div class="time-value" id="days">00</div>
+                    <div class="time-label">Days</div>
+                </div>
+                
+                <div class="separator">:</div>
+                
+                <div class="time-unit">
+                    <div class="time-value" id="hours">00</div>
+                    <div class="time-label">Hours</div>
+                </div>
+                
+                <div class="separator">:</div>
+                
+                <div class="time-unit">
+                    <div class="time-value" id="minutes">00</div>
+                    <div class="time-label">Minutes</div>
+                </div>
+                
+                <div class="separator">:</div>
+                
+                <div class="time-unit">
+                    <div class="time-value" id="seconds">00</div>
+                    <div class="time-label">Seconds</div>
+                </div>
+            </div>
+            
+            <div class="event-message" id="eventMessage">
+                Get ready for the most amazing festival experience!
+            </div>
+        </main>
+        
+        <footer>
+            <div class="festival-icons">
+                <span class="icon">🎵</span>
+                <span class="icon">🎸</span>
+                <span class="icon">🎤</span>
+                <span class="icon">🎼</span>
+                <span class="icon">🎺</span>
+            </div>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
